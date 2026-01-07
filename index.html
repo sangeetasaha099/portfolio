@@ -13,36 +13,36 @@
             --light-bg: #f9f9f9;
             --white: #ffffff;
         }
-        
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
             color: var(--text-color);
             background-color: var(--light-bg);
         }
-        
+
         a {
             text-decoration: none;
             color: var(--secondary-color);
             transition: color 0.3s ease;
         }
-        
+
         a:hover {
             color: var(--accent-color);
         }
-        
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 20px;
         }
-        
+
         /* Header */
         header {
             background-color: var(--primary-color);
@@ -54,40 +54,40 @@
             z-index: 100;
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
-        
+
         nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
-        
+
         .logo {
             font-size: 24px;
             font-weight: bold;
         }
-        
+
         .logo span {
             color: var(--secondary-color);
         }
-        
+
         .nav-links {
             display: flex;
             list-style: none;
         }
-        
+
         .nav-links li {
             margin-left: 30px;
         }
-        
+
         .nav-links a {
             color: var(--white);
             font-weight: 500;
         }
-        
+
         .nav-links a:hover {
             color: var(--secondary-color);
         }
-        
+
         /* Hero Section */
         .hero {
             padding: 150px 0 100px;
@@ -95,18 +95,18 @@
             color: var(--white);
             text-align: center;
         }
-        
+
         .hero h1 {
             font-size: 3rem;
             margin-bottom: 20px;
         }
-        
+
         .hero p {
             font-size: 1.2rem;
             max-width: 700px;
             margin: 0 auto 30px;
         }
-        
+
         .btn {
             display: inline-block;
             background-color: var(--secondary-color);
@@ -116,20 +116,20 @@
             font-weight: 600;
             transition: all 0.3s ease;
         }
-        
+
         .btn:hover {
             background-color: var(--accent-color);
             color: var(--white);
             transform: translateY(-3px);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
         }
-        
+
         /* About Section */
         .about {
             padding: 100px 0;
             background-color: var(--white);
         }
-        
+
         .section-title {
             text-align: center;
             margin-bottom: 60px;
@@ -137,7 +137,7 @@
             color: var(--primary-color);
             position: relative;
         }
-        
+
         .section-title::after {
             content: '';
             display: block;
@@ -146,47 +146,47 @@
             background-color: var(--secondary-color);
             margin: 15px auto 0;
         }
-        
+
         .about-content {
             display: flex;
             align-items: center;
             justify-content: space-between;
             flex-wrap: wrap;
         }
-        
+
         .about-img {
             flex: 1;
             min-width: 300px;
             margin-right: 60px;
         }
-        
+
         .about-img img {
             width: 100%;
             border-radius: 10px;
             box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
         }
-        
+
         .about-text {
             flex: 2;
             min-width: 300px;
         }
-        
+
         .about-text h3 {
             font-size: 1.8rem;
             margin-bottom: 20px;
             color: var(--primary-color);
         }
-        
+
         .about-text p {
             margin-bottom: 20px;
         }
-        
+
         .skills {
             display: flex;
             flex-wrap: wrap;
             margin-top: 30px;
         }
-        
+
         .skill-tag {
             background-color: #ecf0f1;
             color: var(--primary-color);
@@ -196,19 +196,19 @@
             font-size: 0.9rem;
             font-weight: 500;
         }
-        
+
         /* Projects Section */
         .projects {
             padding: 100px 0;
             background-color: var(--light-bg);
         }
-        
+
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
             gap: 30px;
         }
-        
+
         .project-card {
             background-color: var(--white);
             border-radius: 10px;
@@ -216,45 +216,45 @@
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
-        
+
         .project-card:hover {
             transform: translateY(-10px);
             box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
         }
-        
+
         .project-img {
             height: 200px;
             background-color: #ddd;
             position: relative;
             overflow: hidden;
         }
-        
+
         .project-img img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             transition: transform 0.5s ease;
         }
-        
+
         .project-card:hover .project-img img {
             transform: scale(1.1);
         }
-        
+
         .project-content {
             padding: 25px;
         }
-        
+
         .project-content h3 {
             margin-bottom: 15px;
             color: var(--primary-color);
         }
-        
+
         .project-tags {
             display: flex;
             flex-wrap: wrap;
             margin: 15px 0;
         }
-        
+
         .project-tag {
             background-color: #e3f2fd;
             color: var(--secondary-color);
@@ -263,19 +263,19 @@
             margin: 0 5px 5px 0;
             font-size: 0.8rem;
         }
-        
+
         /* Experience Section */
         .experience {
             padding: 100px 0;
             background-color: var(--white);
         }
-        
+
         .timeline {
             position: relative;
             max-width: 800px;
             margin: 0 auto;
         }
-        
+
         .timeline::after {
             content: '';
             position: absolute;
@@ -286,22 +286,22 @@
             left: 50%;
             margin-left: -2px;
         }
-        
+
         .timeline-item {
             padding: 10px 40px;
             position: relative;
             width: 50%;
             box-sizing: border-box;
         }
-        
+
         .timeline-item:nth-child(odd) {
             left: 0;
         }
-        
+
         .timeline-item:nth-child(even) {
             left: 50%;
         }
-        
+
         .timeline-item::after {
             content: '';
             position: absolute;
@@ -314,28 +314,28 @@
             border-radius: 50%;
             z-index: 1;
         }
-        
+
         .timeline-item:nth-child(even)::after {
             left: -10px;
         }
-        
+
         .timeline-content {
             padding: 20px;
             background-color: var(--white);
             border-radius: 6px;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
         }
-        
+
         .timeline-date {
             color: var(--secondary-color);
             font-weight: 600;
         }
-        
+
         .timeline-title {
             margin: 10px 0;
             color: var(--primary-color);
         }
-        
+
         .timeline-company {
             color: var(--accent-color);
             font-style: italic;
@@ -347,7 +347,7 @@
             background-color: var(--light-bg);
             text-align: center;
         }
-        
+
         .resume-content {
             max-width: 800px;
             margin: 0 auto;
@@ -357,26 +357,26 @@
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
             text-align: center;
         }
-        
+
         .resume-img {
             width: 120px;
             margin: 0 auto 30px;
             opacity: 0.8;
         }
-        
+
         .resume-title {
             font-size: 2rem;
             color: var(--primary-color);
             margin-bottom: 20px;
         }
-        
+
         .resume-text {
             max-width: 600px;
             margin: 0 auto 40px;
             color: #666;
             font-size: 1.1rem;
         }
-        
+
         .download-btn {
             display: inline-block;
             background-color: var(--accent-color);
@@ -389,41 +389,41 @@
             margin-top: 10px;
             box-shadow: 0 10px 20px rgba(231, 76, 60, 0.2);
         }
-        
+
         .download-btn:hover {
             background-color: #d63b2a;
             transform: translateY(-5px);
             box-shadow: 0 15px 30px rgba(231, 76, 60, 0.3);
         }
-        
+
         /* Contact Section */
         .contact {
             padding: 100px 0;
             background-color: var(--light-bg);
         }
-        
+
         .contact-content {
             display: flex;
             flex-wrap: wrap;
             gap: 50px;
         }
-        
+
         .contact-info {
             flex: 1;
             min-width: 300px;
         }
-        
+
         .contact-info h3 {
             margin-bottom: 20px;
             color: var(--primary-color);
         }
-        
+
         .contact-item {
             display: flex;
             align-items: center;
             margin-bottom: 15px;
         }
-        
+
         .contact-icon {
             width: 50px;
             height: 50px;
@@ -436,22 +436,22 @@
             margin-right: 15px;
             font-size: 1.2rem;
         }
-        
+
         .contact-form {
             flex: 2;
             min-width: 300px;
         }
-        
+
         .form-group {
             margin-bottom: 20px;
         }
-        
+
         .form-group label {
             display: block;
             margin-bottom: 8px;
             font-weight: 500;
         }
-        
+
         .form-control {
             width: 100%;
             padding: 12px 15px;
@@ -461,17 +461,17 @@
             font-size: 1rem;
             transition: border-color 0.3s ease;
         }
-        
+
         .form-control:focus {
             outline: none;
             border-color: var(--secondary-color);
         }
-        
+
         textarea.form-control {
             height: 150px;
             resize: vertical;
         }
-        
+
         /* Footer */
         footer {
             background-color: var(--primary-color);
@@ -479,11 +479,11 @@
             padding: 30px 0;
             text-align: center;
         }
-        
+
         .social-links {
             margin-bottom: 20px;
         }
-        
+
         .social-icon {
             display: inline-flex;
             align-items: center;
@@ -495,47 +495,47 @@
             margin: 0 10px;
             transition: all 0.3s ease;
         }
-        
+
         .social-icon:hover {
             background-color: var(--secondary-color);
             transform: translateY(-3px);
         }
-        
+
         .copyright {
             font-size: 0.9rem;
             opacity: 0.8;
         }
-        
+
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
                 font-size: 2.5rem;
             }
-            
+
             .about-img {
                 margin-right: 0;
                 margin-bottom: 30px;
             }
-            
+
             .timeline::after {
                 left: 31px;
             }
-            
+
             .timeline-item {
                 width: 100%;
                 padding-left: 70px;
                 padding-right: 25px;
             }
-            
+
             .timeline-item:nth-child(even) {
                 left: 0;
             }
-            
+
             .timeline-item::after {
                 left: 20px;
                 right: auto;
             }
-            
+
             .timeline-item:nth-child(even)::after {
                 left: 20px;
             }
@@ -562,7 +562,7 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="container">
-            <h1>Data Analyst & Visualization Expert</h1>
+            <h1>Data Analyst & Visualisation Expert</h1>
             <p>Transforming complex data into actionable insights through advanced analytics and compelling visualisations </p>
             <a href="#contact" class="btn">Get In Touch</a>
         </div>
@@ -578,7 +578,7 @@
                 </div> -->
                 <div class="about-text">
                     <h3>Hi, I'm Sangeeta Saha</h3>
-                    <p>I'm a passionate Data Analyst with 1+ years of experience transforming raw data into meaningful insights that drive business decisions. My expertise lies in statistical analysis, data visualisation, and building predictive models.</p>
+                    <p>I'm a passionate Data Analyst with 2+ years of experience transforming raw data into meaningful insights that drive business decisions. My expertise lies in statistical analysis, data visualisation, and building predictive models.</p>
                     <p>I specialise in identifying patterns, trends, and correlations within complex datasets to help organisations optimise their operations, increase revenue, and make data-driven decisions.</p>
                     <h3>My Skills</h3>
                     <div class="skills">
@@ -613,7 +613,7 @@
                         <img src="images/energy_economic_growth.jpeg" alt="Project 1">
                     </div>
                     <div class="project-content">
-                        <h3>Economic Grwoth and Energy Consumption Variation</h3>
+                        <h3>Economic Grwoth Vs Energy Consumption</h3>
                         <p>A time series analysis exploring how economic growth impacts energy consumption across Asian countries during high and low GDP growth periods.</p>
                         <div class="project-tags">
                             <span class="project-tag">R</span>
@@ -623,7 +623,7 @@
                         <a href="https://github.com/sangeetasaha099/Projects/tree/main/Variation-between-economic-growth-and-energy-consumption" class="btn">View Project</a>
                     </div>
                 </div>
-                
+
 <!--                 Project 2 -->
                 <div class="project-card">
                     <div class="project-img">
@@ -643,7 +643,7 @@
                         <a href="https://github.com/sangeetasaha099/Projects/tree/main/Loan%20Approval%20Prediction%20and%20Analysis%20Using%20Machine%20Learning%20Techniques" class="btn">View Project</a>
                     </div>
                 </div>
-                
+
                 <!-- Project 3 -->
                 <div class="project-card">
                     <div class="project-img">
@@ -665,30 +665,39 @@
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="experience">
+    <!-- <section id="experience" class="experience">
         <div class="container">
             <h2 class="section-title">Professional Experience</h2>
             <div class="timeline">
-                <!-- Experience 1 -->
-                <div class="timeline-item">
+                 Experience 1
+                 <div class="timeline-item">
                     <div class="timeline-content">
-                        <span class="timeline-date">Oct, 2023 - Present</span>
+                        <span class="timeline-date">Apr, 2025 - Present</span>
+                        <h3 class="timeline-title">Data Analyst - I</h3>
+                        <p class="timeline-company">Vantage Circle</p>
+                        <p>Owned and delivered end-to-end data solutions that empowered business teams with actionable insights on user health and engagement.</p>
+                    </div>
+                </div> -->
+                <!-- Experience 2 -->
+                <!-- <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Oct, 2023 - Mar, 2025</span>
                         <h3 class="timeline-title">Data Analyst</h3>
                         <p class="timeline-company">Vantage Circle</p>
                         <p>Owned and delivered end-to-end data solutions that empowered business teams with actionable insights on user health and engagement.</p>
                     </div>
-                </div>
-                
-                <!-- Experience 2 -->
-                <div class="timeline-item">
+                </div> -->
+
+                <!-- Experience 3 -->
+                <!-- <div class="timeline-item">
                     <div class="timeline-content">
                         <span class="timeline-date">July, 2023 - Oct, 2023</span>
                         <h3 class="timeline-title">Data Analyst Trainee(Intern)</h3>
                         <p class="timeline-company">Vantege Circle</p>
                         <p>Contributed to transforming raw data into meaningful stories, enhancing decision-making around recognition and rewards.</p>
                     </div>
-                </div>
-                
+                </div> -->
+
                 <!-- Experience 3 -->
 <!--                 <div class="timeline-item">
                     <div class="timeline-content">
@@ -698,9 +707,59 @@
                         <p>Assisted in data collection, cleaning, and visualisation projects. Developed SQL queries for regular reporting and helped create interactive dashboards.</p>
                     </div>
                 </div> -->
-            </div>
+            <!-- </div>
         </div>
-    </section>
+    </section> -->
+
+    <section id="experience" class="experience">
+    <div class="container">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="experience-wrapper">
+
+            <!-- LEFT: Timeline -->
+            <div class="timeline">
+
+                <div class="timeline-item active">
+                    <span class="timeline-date">Apr 2025 – Present</span>
+                    <h3 class="timeline-title">Data Analyst – I</h3>
+                    <span class="badge">Promotion</span>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">Oct 2023 – Mar 2025</span>
+                    <h3 class="timeline-title">Data Analyst</h3>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">Jul 2023 – Oct 2023</span>
+                    <h3 class="timeline-title">Data Analyst Trainee (Intern)</h3>
+                </div>
+
+            </div>
+
+            <!-- RIGHT: Role Description -->
+            <div class="role-details">
+                <h3 class="company-name">Vantage Circle</h3>
+                <br>
+                <ul class="role-points">
+                   <li>Architected and owned end-to-end analytical workflows for B2B platforms, delivering scalable insights across health, engagement, and rewards domains.</li>
+
+                    <li>Optimised Python–SQL data pipelines handling high-volume datasets, improving data processing efficiency and report generation timelines.</li>
+
+                    <li>Redesigned Redis caching architecture to address memory leaks and performance degradation, achieving significant reductions in memory footprint and improving data retrieval latency.</li>
+
+                    <li>Applied statistical techniques and anomaly detection methods to identify data inconsistencies and user-specific deviations, improving analytical accuracy.</li>
+
+                    <li>Built and maintained production-grade dashboards using Dash and Flask, supporting real-time monitoring of business-critical KPIs for multiple stakeholders.</li>
+
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 <!--Resume Download Section  -->
     <section id="resume" class="resume">
         <div class="container">
