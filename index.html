@@ -483,6 +483,15 @@
 
         .education-card:hover { border-color: var(--border-strong); }
 
+        .education-date {
+            display: block;
+            font-family: var(--mono);
+            font-size: 11.5px;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+            margin-bottom: 8px;
+        }
+
         .education-card h3 {
             font-size: 16.5px;
             color: var(--text);
@@ -666,15 +675,19 @@
                     <div class="skill-group">
                         <span class="skill-group-label">Analytics &amp; Statistics</span>
                         <div class="skills-grid">
-                            <div class="skill-item">SQL</div>
+                            <div class="skill-item">SQL / MySQL</div>
                             <div class="skill-item">Python</div>
                             <div class="skill-item">Pandas / NumPy</div>
+                            <div class="skill-item">Polars</div>
+                            <div class="skill-item">Excel</div>
+                            <div class="skill-item">R</div>
                             <div class="skill-item">Statistical Analysis</div>
                             <div class="skill-item">Hypothesis Testing</div>
-                            <div class="skill-item">Time Series</div>
+                            <div class="skill-item">Regression</div>
+                            <div class="skill-item">Time Series / Forecasting</div>
                             <div class="skill-item">Exploratory Analysis</div>
+                            <div class="skill-item">Root Cause Analysis</div>
                             <div class="skill-item">Anomaly Detection</div>
-                            <div class="skill-item">R</div>
                         </div>
                     </div>
 
@@ -686,8 +699,10 @@
                             <div class="skill-item">Predictive Modeling</div>
                             <div class="skill-item">Feature Engineering</div>
                             <div class="skill-item">LLMs</div>
-                            <div class="skill-item">RAG</div>
-                            <div class="skill-item">Vector Search (FAISS)</div>
+                            <div class="skill-item">RAG Pipelines</div>
+                            <div class="skill-item">Vector Search (FAISS / Qdrant)</div>
+                            <div class="skill-item">Prompt Engineering</div>
+                            <div class="skill-item">Hugging Face</div>
                             <div class="skill-item">Agent Architectures</div>
                             <div class="skill-item">LLM Evaluation</div>
                             <div class="skill-item">MediaPipe / TFLite</div>
@@ -695,13 +710,27 @@
                     </div>
 
                     <div class="skill-group">
-                        <span class="skill-group-label">Reporting &amp; Engineering</span>
+                        <span class="skill-group-label">BI, Reporting &amp; Engineering</span>
                         <div class="skills-grid">
+                            <div class="skill-item">Power BI</div>
                             <div class="skill-item">Dash / Plotly</div>
+                            <div class="skill-item">KPI Reporting</div>
+                            <div class="skill-item">Report Automation</div>
                             <div class="skill-item">Flask</div>
-                            <div class="skill-item">Data Pipelines</div>
+                            <div class="skill-item">ETL / Data Pipelines</div>
                             <div class="skill-item">Redis</div>
+                            <div class="skill-item">Docker</div>
                             <div class="skill-item">Git</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <span class="skill-group-label">Business &amp; Stakeholder</span>
+                        <div class="skills-grid">
+                            <div class="skill-item">Requirements Definition</div>
+                            <div class="skill-item">Stakeholder Management</div>
+                            <div class="skill-item">Business Metrics Definition</div>
+                            <div class="skill-item">Data-Driven Recommendations</div>
                         </div>
                     </div>
                 </div>
@@ -910,12 +939,19 @@
             </div>
             <div class="education-grid">
                 <div class="education-card">
+                    <span class="education-date">Aug 2022 – Jun 2023</span>
                     <h3>Post-Graduate Diploma in Statistical Methods and Analytics</h3>
-                    <p>Indian Statistical Institute</p>
+                    <p>Indian Statistical Institute, Tezpur</p>
                 </div>
                 <div class="education-card">
+                    <span class="education-date">Dec 2020 – Jul 2022</span>
                     <h3>M.Sc. in Mathematics</h3>
-                    <p>Postgraduate degree</p>
+                    <p>North Eastern Hill University, Shillong</p>
+                </div>
+                <div class="education-card">
+                    <span class="education-date">Jun 2017 – Dec 2020</span>
+                    <h3>B.Sc. in Mathematics</h3>
+                    <p>St. Edmund's College, Shillong</p>
                 </div>
             </div>
         </div>
@@ -931,7 +967,7 @@
             <div class="resume-card">
                 <h3 class="resume-title">Get a copy of my detailed resume</h3>
                 <p class="resume-text">Looking for a more comprehensive overview of my professional background, skills, education, and certifications? Download my full resume in PDF format.</p>
-                <a href="Sangeeta-Saha_Resume.pdf" class="download-btn" download>Download Resume</a>
+                <a href="Sangeeta-Saha-Resume.pdf" class="download-btn" download>Download Resume</a>
             </div>
         </div>
     </section>
